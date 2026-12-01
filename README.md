@@ -308,6 +308,7 @@ This repository is a living, community-driven collection of the **best AI tools,
 - **[Canva AI](https://canva.com)** — AI-powered graphic design
 - **[Framer AI](https://framer.com)** — AI website builder
 - **[Galileo AI](https://usegalileo.ai)** — Text-to-UI generation
+- **[Kite](https://kite.new)** — Agent-first design canvas; AI agents edit real layers via hosted MCP
 
 ---
 
